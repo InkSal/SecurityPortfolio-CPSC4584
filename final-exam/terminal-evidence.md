@@ -2,7 +2,7 @@
 
 Exam ID: MHS-F26-J6T9H4P8
 
-Commands and execution output transcribed from the supplied CyLab Webshell session.
+
 
 ```text
 echo "========== WEEK 08: WEB TRAFFIC =========="
